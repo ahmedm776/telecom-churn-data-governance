@@ -1,0 +1,5 @@
+# Pinned versions the dashboard and its tests were verified with on 2026-11-05
+dash==3.3.0
+plotly==6.5.0
+pandas==2.3.3
+pytest
